@@ -1,0 +1,4 @@
+interface:
+  display_name: "RIGOL DS1104Z 示波器"
+  short_description: "通过 USB 读取示波器、保存截图和波形、设置时基与通道"
+  default_prompt: "使用 $rigol-ds1104z 读取示波器状态并保存一张屏幕截图，保留当前采集设置。"

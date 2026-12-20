@@ -1,0 +1,5 @@
+src/stm32h7_self_controller/Drivers/** linguist-vendored
+src/stm32h7_self_controller/Middlewares/** linguist-vendored
+*.sh text eol=lf
+*.py text eol=lf
+*.swift text eol=lf
